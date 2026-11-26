@@ -284,7 +284,7 @@ The main objectives of this system are:
 
 **NIYOMUGABO Etiene**
 
-|UR Student | Web Developer | Programmer | Technology Enthusiast | AI Developer
+Web Developer | Programmer | Technology Enthusiast | AI Developer
 
 🌐 **Portfolio:** [Visit My Portfolio](https://niyomugaboetiene.vercel.app)
 
